@@ -18,7 +18,7 @@
   <!-- Inter Google Font -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -31,17 +31,18 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            serif: ['"Instrument Serif"', 'serif'],
+            sans: ['Figtree', 'sans-serif'],
+            serif: ['"Bricolage Grotesque"', 'sans-serif'],
             mono: ['"JetBrains Mono"', 'monospace'],
           },
           colors: {
             brand: {
-              50: '#faf5e8',
-              400: '#d9b568',
-              500: '#c8972e',
-              600: '#a87817',
-              700: '#7c5910',
+              50: '#eef2ff',
+              300: '#c7d2fe',
+              400: '#a5b4fc',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
             },
             dark: {
               bg: 'rgb(var(--c-bg) / <alpha-value>)',
@@ -78,20 +79,20 @@
   <style>
     /* Theme tokens — dark (default) */
     :root {
-      --c-bg: 10 13 24;
-      --c-card: 17 21 36;
-      --c-card-hover: 23 28 46;
-      --c-border: 39 42 61;
+      --c-bg: 14 15 34;
+      --c-card: 24 26 54;
+      --c-card-hover: 33 35 70;
+      --c-border: 50 53 97;
       --c-border-hover: 59 60 84;
       color-scheme: dark;
     }
     /* Theme tokens — light (warm cream, paired with navy/gold) */
     html.light {
-      --c-bg: 250 247 239;
-      --c-card: 255 253 248;
-      --c-card-hover: 246 239 223;
-      --c-border: 231 220 194;
-      --c-border-hover: 213 197 159;
+      --c-bg: 240 242 255;
+      --c-card: 255 255 255;
+      --c-card-hover: 247 248 255;
+      --c-border: 217 220 245;
+      --c-border-hover: 180 185 232;
       color-scheme: light;
     }
 
@@ -127,8 +128,8 @@
     }
     html.light .bg-grid-pattern {
       background-image: 
-        linear-gradient(to right, rgba(60, 47, 15, 0.045) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(60, 47, 15, 0.045) 1px, transparent 1px);
+        linear-gradient(to right, rgba(60, 60, 160, 0.045) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(60, 60, 160, 0.045) 1px, transparent 1px);
     }
 
     /* ============================================================ */
@@ -136,22 +137,22 @@
     /* ============================================================ */
     html.light body { background-color: rgb(var(--c-bg)); }
 
-    html.light .text-slate-100 { color: #1c1710 !important; }
-    html.light .text-slate-200 { color: #2a2418 !important; }
-    html.light .text-slate-300 { color: #4a4330 !important; }
-    html.light .text-slate-400 { color: #756c53 !important; }
-    html.light .text-slate-500 { color: #756c53 !important; }
-    html.light .text-slate-600 { color: #a89a76 !important; }
-    html.light .hover\:text-slate-200:hover { color: #1c1710 !important; }
-    html.light .hover\:text-slate-300:hover { color: #4a4330 !important; }
-    html.light .placeholder-slate-500::placeholder { color: #a89a76 !important; }
-    html.light .hover\:border-slate-700:hover { border-color: #d5c9a3 !important; }
+    html.light .text-slate-100 { color: #171a35 !important; }
+    html.light .text-slate-200 { color: #262a4a !important; }
+    html.light .text-slate-300 { color: #3d4166 !important; }
+    html.light .text-slate-400 { color: #5f6385 !important; }
+    html.light .text-slate-500 { color: #5f6385 !important; }
+    html.light .text-slate-600 { color: #8a8fb5 !important; }
+    html.light .hover\:text-slate-200:hover { color: #171a35 !important; }
+    html.light .hover\:text-slate-300:hover { color: #3d4166 !important; }
+    html.light .placeholder-slate-500::placeholder { color: #8a8fb5 !important; }
+    html.light .hover\:border-slate-700:hover { border-color: #b4b9e8 !important; }
 
     html.light [class~="text-white"]:not([style*="background-color"]):not([class*="bg-brand"]):not([class*="bg-gradient"]):not([class*="bg-white"]) {
-      color: #1c1710 !important;
+      color: #171a35 !important;
     }
     html.light [class~="hover:text-white"]:hover:not([class*="hover:bg-brand"]):not([class*="hover:from-brand"]) {
-      color: #1c1710 !important;
+      color: #171a35 !important;
     }
 
     /* ---- UI polish ---- */
@@ -163,7 +164,7 @@
     #input-search { padding-top: 1rem; padding-bottom: 1rem; font-size: 0.95rem; }
     #section-pinned .font-serif, #section-all .font-serif { font-style: normal; font-size: 1.125rem; }
     button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
-      outline: 2px solid rgb(200 151 46); outline-offset: 2px;
+      outline: 2px solid rgb(99 102 241); outline-offset: 2px;
     }
     .group h3 { letter-spacing: -0.005em; }
     @media (max-width: 640px) { main { padding-top: 1.25rem; } }
@@ -189,9 +190,30 @@
     .tile3d-fav { position: relative; z-index: 1; width: 62%; height: 62%; object-fit: contain; filter: drop-shadow(0 2px 2px rgba(0,0,0,.35)); }
     .card3d:hover .tile3d { transform: translateY(-1px) scale(1.04); }
     .open-pill { color: rgb(var(--c-border-hover)); background: transparent; border: 1px solid rgb(var(--c-border)); color: #cbd5e1; transition: all .2s ease; }
-    html.light .open-pill { color: #4a4330; }
-    .card3d:hover .open-pill, .card3d:focus-visible .open-pill { background: #a87817; border-color: #a87817; color: #fff; }
-    .card3d:focus-visible { outline: 2px solid rgb(200 151 46); outline-offset: 2px; }
+    html.light .open-pill { color: #3d4166; }
+    .card3d:hover .open-pill, .card3d:focus-visible .open-pill { background: #4f46e5; border-color: #4f46e5; color: #fff; }
+    .card3d:focus-visible { outline: 2px solid rgb(99 102 241); outline-offset: 2px; }
+
+    /* ---- refreshed look ---- */
+    body.bg-grid-pattern, html.light body.bg-grid-pattern {
+      background-image: radial-gradient(60rem 30rem at 0% 0%, rgba(99,102,241,.16), transparent 70%), radial-gradient(50rem 30rem at 100% 20%, rgba(236,72,153,.11), transparent 70%);
+      background-size: auto; background-attachment: fixed; }
+    h1, h2, h3, .font-serif { font-family: 'Bricolage Grotesque', sans-serif; }
+    .hero { background: radial-gradient(28rem 18rem at 92% 0%, rgba(251,146,60,.85), transparent 70%), linear-gradient(120deg, #3730a3, #6d28d9 55%, #be185d);
+      box-shadow: 0 24px 48px -24px rgba(109,40,217,.7); }
+    #view-dashboard .hero :is(h2, p, div, i, svg) { color: #fff !important; }
+    #view-dashboard .hero #greeting-text { font-size: clamp(2.25rem, 6vw, 3.75rem); font-weight: 800; }
+    #view-dashboard .hero .border-t { border-color: rgba(255,255,255,.22); }
+    #view-dashboard .hero .grid > div { background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.18); border-radius: 1rem; padding: .75rem; }
+    #view-dashboard .hero #metric-total-links, #view-dashboard .hero #metric-pinned-links, #view-dashboard .hero #metric-total-clicks { font-size: 1.6rem; line-height: 1.2; font-family: 'Bricolage Grotesque', sans-serif; }
+    #view-dashboard #input-search { background: #fff; color: #171a35 !important; border: 0; box-shadow: 0 10px 24px -10px rgba(0,0,0,.45); }
+    #view-dashboard .hero :is(#input-search ~ *, #input-search ~ * *) { color: #4338ca !important; }
+    #view-dashboard .hero .relative > svg { color: #4f46e5 !important; z-index: 1; }
+    #search-shortcut { background: #eef2ff; border-color: #c7d2fe; }
+    .tint { border-radius: 1.25rem; background: linear-gradient(155deg, color-mix(in srgb, var(--c) 24%, rgb(var(--c-card))), rgb(var(--c-card)) 65%) !important;
+      border-color: color-mix(in srgb, var(--c) 38%, rgb(var(--c-border))) !important; transition: transform .2s, box-shadow .2s; }
+    .tint:hover { transform: translateY(-3px); border-color: var(--c) !important; box-shadow: 0 18px 30px -18px var(--c); }
+    html.light .text-brand-400, html.light .text-brand-300 { color: #4f46e5; }
   </style>
 </head>
 <body class="min-h-screen bg-dark-bg text-slate-100 flex flex-col font-sans selection:bg-brand-500 selection:text-white antialiased relative overflow-x-hidden bg-grid-pattern">
@@ -325,7 +347,7 @@
     <div id="view-dashboard" class="space-y-7 animate-fadeIn">
       
       <!-- Hero Greeting & Quick Search Bar -->
-      <div class="relative overflow-hidden rounded-2xl border border-dark-border bg-dark-card p-6 sm:p-8">
+      <div class="hero relative overflow-hidden rounded-3xl p-6 sm:p-10">
         <div class="max-w-2xl space-y-2">
           <h2 id="greeting-text" class="font-serif italic text-3xl sm:text-4xl text-white tracking-tight">
             Good day, Amanullah
@@ -1292,7 +1314,7 @@
 
       if (viewMode === 'compact') {
         return `
-          <div class="group flex items-center justify-between p-3 rounded-xl bg-dark-card hover:bg-dark-cardHover border border-dark-border hover:border-brand-500/50 transition-colors">
+          <div style="--c:${link.color || '#3B82F6'}" class="tint group flex items-center justify-between p-3 rounded-xl bg-dark-card hover:bg-dark-cardHover border border-dark-border hover:border-brand-500/50 transition-colors">
             <div class="flex items-center gap-3.5 min-w-0 flex-1 cursor-pointer" onclick="launchLink('${link.id}')">
               ${tile3d(link, 'sm')}
               <div class="min-w-0 flex-1">
@@ -1323,7 +1345,7 @@
 
       // Modern Grid Card
       return `
-        <div class="card3d group relative flex flex-col p-5 rounded-2xl bg-dark-card hover:bg-dark-cardHover border border-dark-border hover:border-brand-500/50 transition-colors duration-200 cursor-pointer" role="link" tabindex="0" aria-label="Open ${link.title}" onclick="launchLink('${link.id}')" onkeydown="if(event.target===this&&event.key==='Enter'){launchLink('${link.id}')}">
+        <div style="--c:${link.color || '#3B82F6'}" class="tint card3d group relative flex flex-col p-5 rounded-2xl bg-dark-card hover:bg-dark-cardHover border border-dark-border hover:border-brand-500/50 transition-colors duration-200 cursor-pointer" role="link" tabindex="0" aria-label="Open ${link.title}" onclick="launchLink('${link.id}')" onkeydown="if(event.target===this&&event.key==='Enter'){launchLink('${link.id}')}">
           <div class="flex items-start justify-between gap-3">
             ${tile3d(link, 'lg')}
             <div class="flex items-center -mr-1.5 -mt-1.5" onclick="event.stopPropagation()">
@@ -1792,7 +1814,7 @@
     // ADMIN: Password-gated Add / Edit / Delete / Settings
     // ============================================================
     function initAdminSession() {
-      adminUnlocked = sessionStorage.getItem('ak-hub-admin') === '1';
+      try { adminUnlocked = localStorage.getItem('ak-hub-admin') === '1'; } catch (e) {}
       updateAdminButtonUI();
     }
 
@@ -1822,7 +1844,7 @@
     function handleAdminButtonClick() {
       if (adminUnlocked) {
         adminUnlocked = false;
-        sessionStorage.removeItem('ak-hub-admin');
+        try { localStorage.removeItem('ak-hub-admin'); } catch (e) {}
         updateAdminButtonUI();
         if (currentView === 'settings') {
           switchView('dashboard');
@@ -1867,7 +1889,7 @@
 
       if (entered === ADMIN_PASSWORD) {
         adminUnlocked = true;
-        sessionStorage.setItem('ak-hub-admin', '1');
+        try { localStorage.setItem('ak-hub-admin', '1'); } catch (e) {}
         updateAdminButtonUI();
         closeAdminModal();
         showToast('Admin unlocked');
